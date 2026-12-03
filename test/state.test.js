@@ -5,7 +5,8 @@ import { names } from "../lib/LineBreak.js";
 import util from "util";
 
 const {
-  CM, SA,
+  CM,
+  SA,
 } = names;
 
 describe("manage parsing state", () => {

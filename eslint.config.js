@@ -18,7 +18,7 @@ export default [
       "lib/LineBreak.js",
     ],
     rules: {
-      "@stylistic/object-curly-spacing": "off",
+      "@stylistic/list-style": "off",
     },
   },
 ];
